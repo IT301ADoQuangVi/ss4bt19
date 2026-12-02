@@ -125,7 +125,7 @@ JSON không có kiểu tuple. Khi một tuple Python được `json.dumps()`, n�
 Báo cáo tháng 7 in ra:
 
 ```
-Tháng 7: 1.245.000đ
+Tháng 7: 835.000đ
   Ăn uống: 210.000đ
     Cà phê: 60.000đ
   Di chuyển: 195.000đ
